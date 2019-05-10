@@ -1,6 +1,12 @@
 # Expression
 An expression is a string that can be interpreted as a mathematical expression. Expressions accept an unknown variable, 'x', which is passed by HungerTweaker whenever the expression is executed.
 
+## Available Operators
+- +, -, *, /
+- sqrt(value), sin(value), cos(value), tan(value), ceil(value), round(value)
+- random(bounds)
+  - Generates a random number between 0 (inclusive) and `bounds` (exclusive).
+
 ## Example
 `mods.hungertweaker.Hunger.setMaxHunger("x*2");`
 
