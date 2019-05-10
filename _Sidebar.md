@@ -1,0 +1,13 @@
+- Food
+	- [FoodValues](https://github.com/coolsquid/HungerTweaker/wiki/FoodValues)
+- Hunger
+	- [Exhaustion](https://github.com/coolsquid/HungerTweaker/wiki/Exhaustion)
+	- [ExhaustingAction](https://github.com/coolsquid/HungerTweaker/wiki/ExhaustingAction)
+	- [Hunger](https://github.com/coolsquid/HungerTweaker/wiki/Hunger)
+	- [PeacefulRegen](https://github.com/coolsquid/HungerTweaker/wiki/PeacefulRegen)
+	- [Regen](https://github.com/coolsquid/HungerTweaker/wiki/Regen)
+	- [SaturatedRegen](https://github.com/coolsquid/HungerTweaker/wiki/SaturatedRegen)
+	- [Starvation](https://github.com/coolsquid/HungerTweaker/wiki/Starvation)
+- [Events](https://github.com/coolsquid/HungerTweaker/wiki/HungerEvents)
+- Utilities
+	- [Expression](https://github.com/coolsquid/HungerTweaker/wiki/Expression)
