@@ -10,5 +10,6 @@
 	- [Regen](https://github.com/coolsquid/HungerTweaker/wiki/Regen)
 	- [SaturatedRegen](https://github.com/coolsquid/HungerTweaker/wiki/SaturatedRegen)
 - [Events](https://github.com/coolsquid/HungerTweaker/wiki/HungerEvents)
+- [HUD](https://github.com/coolsquid/HungerTweaker/wiki/HUD)
 - Utilities
 	- [Expression](https://github.com/coolsquid/HungerTweaker/wiki/Expression)
