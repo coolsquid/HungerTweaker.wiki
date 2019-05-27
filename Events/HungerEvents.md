@@ -46,8 +46,8 @@ Event handlers are registered through the HungerEvents class. HungerTweaker expo
 - onExhausted(IEventHandler<ExhaustedEvent>)
 	- Fired when the player is exhausted.
 	- Modifiable variables:
-    - deltaHunger
-    - deltaSaturation
+	- deltaHunger
+	- deltaSaturation
 	- Constant variables:
 		- currentExhaustionLevel
 		- player
