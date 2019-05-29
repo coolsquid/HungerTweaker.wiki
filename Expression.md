@@ -27,9 +27,13 @@ If an expression is wrapped in double-quotes, CraftTweaker will interpret it as 
 If you are accessing 'x', you should use a HungerTweaker expression. Otherwise, you should use a CraftTweaker expression, as evaluating the expression once is quicker than evaluating it every time the value is retrieved.
 
 Good:
+
 `mods.hungertweaker.Hunger.setMaxHunger("x*2");`
+
 `mods.hungertweaker.Hunger.setMaxHunger(2*2);`
 
 Bad:
+
 `mods.hungertweaker.Hunger.setMaxHunger(x*2); // This will break things`
+
 `mods.hungertweaker.Hunger.setMaxHunger("2*2"); // This will not break things, but it is somewhat slower`
