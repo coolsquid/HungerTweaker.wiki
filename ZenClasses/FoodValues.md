@@ -42,4 +42,5 @@ If multiple ingredients are attached to FoodValues and match a given item, the i
 
 ## Examples
 `<ore:fruit>.foodValues.hunger = "x*10";` // Fruit is healthy. I have no idea if this ore dict entry actually exists, though.
+
 `<minecraft:apple>.foodValues.hunger = 10`
