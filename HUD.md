@@ -1,7 +1,7 @@
 # HUD
 `mods.hungertweaker.HUD`
 ## Static Methods
-- setStatus(IData)
+- `setStatus(IData)`
   - Accepts a number or a string.
   - 0 or "DENY" = disable the food overlay in the HUD
   - 1 or "DEFAULT" = use the Vanilla conditions

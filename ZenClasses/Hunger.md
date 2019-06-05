@@ -1,7 +1,7 @@
 # Hunger
 `mods.hungertweaker.Hunger`
 ## Static Methods
-- setMaxHunger(IData)
+- `setMaxHunger(IData)`
   - Accepts a number or an [expression](https://github.com/coolsquid/HungerTweaker/wiki/Expression).
   - Sets the size of the hunger bar.
     - The UI is not affected.

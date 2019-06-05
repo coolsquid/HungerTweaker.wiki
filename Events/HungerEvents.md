@@ -4,157 +4,157 @@
 Event handlers are registered through the HungerEvents class. HungerTweaker exposes nearly every AppleCore event, and these events can be used to modify food and hunger more dynamically than HungerTweaker's simplified AppleCore wrapper allows.
 
 ## Events
-- onGetFoodValues(IEventHandler<GetFoodValuesEvent>)
+- `onGetFoodValues(IEventHandler<GetFoodValuesEvent>)`
 	- Fired every time food values are retrieved to allow player-dependent control over their values.
 	- Modifiable variables:
-		- hunger
-		- saturationModifier
+		- `hunger`
+		- `saturationModifier`
 	- Constant variables
-		- unmodifiedHunger
-		- unmodifiedSaturationModifier
-		- food
+		- `unmodifiedHunger`
+		- `unmodifiedSaturationModifier`
+		- `food`
 			- The eatable IItemStack
-		- player
+		- `player`
 			- The IPlayer in question
-- onFoodEaten(IEventHandler<FoodEatenEvent>)
+- `onFoodEaten(IEventHandler<FoodEatenEvent>)`
 	- Fired after a food item has been eaten.
 	- Constant variables:
-		- hunger
-		- saturationModifier
-		- hungerAdded
-		- saturationAdded
-		- food
-		- player
-- onFoodStatsAddition(IEventHandler<CTFoodStatsAdditionEvent>)
+		- `hunger`
+		- `saturationModifier`
+		- `hungerAdded`
+		- `saturationAdded`
+		- `food`
+		- `player`
+- `onFoodStatsAddition(IEventHandler<CTFoodStatsAdditionEvent>)`
 	- Fired when a food item is about to be eaten.
 	- Can be canceled, in which case the food will not be eaten.
 	- Constant variables:
-		- hunger
-		- saturationModifier
-		- player
-- onAllowExhaustion(IEventHandler<AllowExhaustionEvent>)
+		- `hunger`
+		- `saturationModifier`
+		- `player`
+- `onAllowExhaustion(IEventHandler<AllowExhaustionEvent>)`
 	- Fired to determine whether the player can become exhausted or not.
 	- Methods:
-		- allow()
+		- `allow()`
 			-	Overrides the Vanilla conditions and makes the player eligible for exhaustion.
-		- deny()
+		- `deny()`
 			-	Overrides the Vanilla conditions and makes the player ineligible for exhaustion.
-		- pass()
+		- `pass()`
 			-	Forces AppleCore to use the Vanilla conditions.
 	- Constant variables:
-		- player
-- onExhausted(IEventHandler<ExhaustedEvent>)
+		- `player`
+- `onExhausted(IEventHandler<ExhaustedEvent>)`
 	- Fired when the player is exhausted.
 	- Modifiable variables:
-		- deltaHunger
-		- deltaSaturation
+		- `deltaHunger`
+		- `deltaSaturation`
 	- Constant variables:
-		- currentExhaustionLevel
-		- player
-- onExhaustingAction(IEventHandler<ExhaustingActionEvent>)
+		- `currentExhaustionLevel`
+		- `player`
+- `onExhaustingAction(IEventHandler<ExhaustingActionEvent>)`
 	- Fired when a player performs an exhausting action.
 	- Modifiable variables:
-		- deltaExhaustion
+		- `deltaExhaustion`
 	- Constant variables:
-		- action
+		- `action`
 			- Either HARVEST_BLOCK, NORMAL_JUMP, SPRINTING_JUMP, ATTACK_ENTITY, DAMAGE_TAKEN, HUNGER_POTION, MOVEMENT_DIVE, MOVEMENT_SWIM, MOVEMENT_SPRINT, MOVEMENT_CROUCH, or MOVEMENT_WALK
-		- player
-- onGetMaxExhaustion(IEventHandler<GetMaxExhaustionEvent>)
+		- `player`
+- `onGetMaxExhaustion(IEventHandler<GetMaxExhaustionEvent>)`
 	- Fired to determine the maximum exhaustion of a player.
 	- Modifiable variables:
-		- maxExhaustionLevel
+		- `maxExhaustionLevel`
 	- Constant variables:
-		- player
-- onGetMaxHunger(IEventHandler<GetMaxHungerEvent>)
+		- `player`
+- `onGetMaxHunger(IEventHandler<GetMaxHungerEvent>)`
 	- Fired to determine the maximum hunger of a player.
 	- Modifiable variables:
-		- maxHunger
+		- `maxHunger`
 	- Constant variables:
-		- player
-- onAllowStarvation(IEventHandler<AllowStarvationEvent>)
+		- `player`
+- `onAllowStarvation(IEventHandler<AllowStarvationEvent>)`
 	- Fired to determine whether the player can starve or not.
 	- Methods:
-		- allow()
+		- `allow()`
 			-	Overrides the Vanilla conditions and makes the player eligible for starvation.
-		- deny()
+		- `deny()`
 			-	Overrides the Vanilla conditions and makes the player ineligible for starvation.
-		- pass()
+		- `pass()`
 			-	Forces AppleCore to use the Vanilla conditions.
 	- Constant variables:
-		- player
-- onGetStarveTickPeriod(IEventHandler<GetStarveTickPeriodEvent>)
+		- `player`
+- `onGetStarveTickPeriod(IEventHandler<GetStarveTickPeriodEvent>)`
 	- Fired to determine how often the starvation effect should be applied.
 	- Modifiable variables:
-		- starveTickPeriod
+		- `starveTickPeriod`
 			- The number of ticks between each time the starvation effect is applied. 80 in Vanilla.
 	- Constant variables:
-		- player
-- onStarve(IEventHandler<StarveEvent>)
+		- `player`
+- `onStarve(IEventHandler<StarveEvent>)`
 	- Fired when the player starves (i.e. immediately before the damage is dealt).
 	- Can be canceled to prevent the damage.
 	- Modifiable variables:
-		- starveDamage
+		- `starveDamage`
 	- Constant variables:
-		- player
-- onAllowRegen(IEventHandler<AllowRegenEvent>)
+		- `player`
+- `onAllowRegen(IEventHandler<AllowRegenEvent>)`
 	- Fired to determine whether the player can regenerate health or not.
 	- Methods:
-		- allow()
+		- `allow()`
 			-	Overrides the Vanilla conditions and makes the player eligible for regen.
-		- deny()
+		- `deny()`
 			-	Overrides the Vanilla conditions and makes the player ineligible for regen.
-		- pass()
+		- `pass()`
 			-	Forces AppleCore to use the Vanilla conditions.
 	- Constant variables:
-		- player
-- onAllowSaturatedRegen(IEventHandler<AllowSaturatedRegenEvent>)
+		- `player`
+- `onAllowSaturatedRegen(IEventHandler<AllowSaturatedRegenEvent>)`
 	- Fired to determine whether the player can regenerate health from saturation or not.
 	- Methods:
-		- allow()
+		- `allow()`
 			-	Overrides the Vanilla conditions and makes the player eligible for saturation regen.
-		- deny()
+		- `deny()`
 			-	Overrides the Vanilla conditions and makes the player ineligible for saturation regen.
-		- pass()
+		- `pass()`
 			-	Forces AppleCore to use the Vanilla conditions.
 	- Constant variables:
-		- player
-- onGetRegenTickPeriod(IEventHandler<GetRegenTickPeriodEvent>)
+		- `player`
+- `onGetRegenTickPeriod(IEventHandler<GetRegenTickPeriodEvent>)`
 	- Fired to determine how often the player should regenerate health.
 	- Modifiable variables:
-		- regenTickPeriod
+		- `regenTickPeriod`
 			- The number of ticks between each time the player's health regenerates. 80 in Vanilla.
 	- Constant variables:
-		- player
-- onGetSaturatedRegenTickPeriod(IEventHandler<GetSaturatedRegenTickPeriodEvent>)
+		- `player`
+- `onGetSaturatedRegenTickPeriod(IEventHandler<GetSaturatedRegenTickPeriodEvent>)`
 	- Fired to determine how often the player should regenerate health from saturation.
 	- Modifiable variables:
-		- regenTickPeriod
+		- `regenTickPeriod`
 			- The number of ticks between each time the player's health regenerates from saturation. 10 in Vanilla.
 	- Constant variables:
-		- player
-- onPeacefulRegen(IEventHandler<PeacefulRegenEvent>)
+		- `player`
+- `onPeacefulRegen(IEventHandler<PeacefulRegenEvent>)`
 	- Fired when the player's health is regenerated in the peaceful game mode.
 	- Can be canceled.
 	- Modifiable variables:
-		- deltaHealth
+		- `deltaHealth`
 	- Constant variables:
-		- player
-- onRegen(IEventHandler<RegenEvent>)
+		- `player`
+- `onRegen(IEventHandler<RegenEvent>)`
 	- Fired when the player's health is regenerated.
 	- Can be canceled.
 	- Modifiable variables:
-		- deltaHealth
-		- deltaExhaustion
+		- `deltaHealth`
+		- `deltaExhaustion`
 	- Constant variables:
-		- player
-- onSaturatedRegen(IEventHandler<SaturatedRegenEvent>)
+		- `player`
+- `onSaturatedRegen(IEventHandler<SaturatedRegenEvent>)`
 	- Fired when the player's health is regenerated from saturation.
 	- Can be canceled.
 	- Modifiable variables:
-		- deltaHealth
-		- deltaExhaustion
+		- `deltaHealth`
+		- `deltaExhaustion`
 	- Constant variables:
-		- player
+		- `player`
 
 ## Examples
 		mods.hungertweaker.events.HungerEvents.onAllowExhaustion(function(event as mods.hungertweaker.events.AllowExhaustionEvent) {

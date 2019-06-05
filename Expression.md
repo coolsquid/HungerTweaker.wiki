@@ -3,16 +3,16 @@ An expression is a string that can be interpreted as a mathematical expression. 
 
 ## Available Operators
 - +, -, \*, /, ^
-- sqrt(value), sin(value), cos(value), tan(value), ceil(value), round(value), nextUp(value), nextDown(value)
-- random(bounds)
+- `sqrt(value)`, `sin(value)`, `cos(value)`, `tan(value)`, `ceil(value)`, `round(value)`, `nextUp(value)`, `nextDown(value)`
+- `random(bounds)`
   - Generates a random integer between 0 (inclusive) and `bounds` (exclusive).
-- random()
+- `random()`
   - Generates a random number between 0 (inclusive) and 1 (exclusive).
-- max(a, b)
+- `max(a, b)`
   - Returns the larger of the two numbers.
-- min(a, b)
+- `min(a, b)`
   - Returns the smaller of the two numbers.
-- clamp(value, min, max)
+- `clamp(value, min, max)`
   - If _value_ is smaller than _min_, the function returns _min_. If _value_ is larger than _max_, the function returns _max_. Otherwise, the function returns _value_.
 
 ## Example

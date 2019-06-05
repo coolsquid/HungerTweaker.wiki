@@ -3,21 +3,21 @@
 
 The ExhaustingAction ZenClass can be used to modify exhaustion gain, both generally and from specific actions.
 ## Constants
-- HARVEST_BLOCK (ExhaustingAction)
-- NORMAL_JUMP (ExhaustingAction)
-- SPRINTING_JUMP (ExhaustingAction)
-- ATTACK_ENTITY (ExhaustingAction)
-- DAMAGE_TAKEN (ExhaustingAction)
-- HUNGER_POTION (ExhaustingAction)
-- MOVEMENT_DIVE (ExhaustingAction)
-- MOVEMENT_SWIM (ExhaustingAction)
-- MOVEMENT_SPRINT (ExhaustingAction)
-- MOVEMENT_CROUCH (ExhaustingAction)
-- MOVEMENT_WALK (ExhaustingAction)
-- ALL (ExhaustingAction[])
+- `HARVEST_BLOCK (ExhaustingAction)`
+- `NORMAL_JUMP (ExhaustingAction)`
+- `SPRINTING_JUMP (ExhaustingAction)`
+- `ATTACK_ENTITY (ExhaustingAction)`
+- `DAMAGE_TAKEN (ExhaustingAction)`
+- `HUNGER_POTION (ExhaustingAction)`
+- `MOVEMENT_DIVE (ExhaustingAction)`
+- `MOVEMENT_SWIM (ExhaustingAction)`
+- `MOVEMENT_SPRINT (ExhaustingAction)`
+- `MOVEMENT_CROUCH (ExhaustingAction)`
+- `MOVEMENT_WALK (ExhaustingAction)`
+- `ALL (ExhaustingAction[])`
 
 ## Methods
-- setDeltaExhaustion(IData)
+- `setDeltaExhaustion(IData)`
   - Accepts a number or an [expression](https://github.com/coolsquid/HungerTweaker/wiki/Expression).
   - The amount of exhaustion that is added by the action.
 
