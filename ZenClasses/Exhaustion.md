@@ -1,5 +1,7 @@
 # Exhaustion
 `mods.hungertweaker.Exhaustion`
+
+The Exhaustion ZenClass can be used to change the effects of exhaustion, to set the maximum exhaustion level, and to enable or disable exhaustion. To modify exhaustion gain, either generally or from specific actions, use the [ExhaustingAction](https://github.com/coolsquid/HungerTweaker/wiki/ExhaustingAction) ZenClass.
 ## Static Methods
 - setMaxExhaustionLevel(IData)
   - Accepts a number or an [expression](https://github.com/coolsquid/HungerTweaker/wiki/Expression).
