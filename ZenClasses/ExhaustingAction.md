@@ -1,5 +1,7 @@
 # ExhaustingAction
 `mods.hungertweaker.ExhaustingAction`
+
+The ExhaustingAction ZenClass can be used to modify exhaustion gain, both generally and from specific actions.
 ## Constants
 - HARVEST_BLOCK (ExhaustingAction)
 - NORMAL_JUMP (ExhaustingAction)
