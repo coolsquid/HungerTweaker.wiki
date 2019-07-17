@@ -17,7 +17,9 @@ If multiple ingredients are attached to FoodValues and match a given item, the i
 - `saturationModifier`
   - Has a setter.
     - Accepts a number or an [expression](https://github.com/coolsquid/HungerTweaker/wiki/Expression).
-    - Sets the saturation added by all item stacks that match the IIngredient.
+    - Modifies the saturation added by all item stacks that match the IIngredient.
+      - The saturation to be added is equal to the hunger value * the saturationModifier * 2.
+      - The player's total saturation value cannot exceed the player's total hunger value.
     - Equivalent to setSaturationModifier(IData).
   - Has a getter.
     - Returns a number.
