@@ -9,9 +9,13 @@ Event handlers are registered through the HungerEvents class. HungerTweaker expo
 	- Modifiable variables:
 		- `hunger`
 		- `saturationModifier`
+			- The saturation to be added is equal to the food's hunger value * the food's saturation modifier * 2.
+			- The player's total saturation value cannot exceed the player's total hunger value.
 	- Constant variables
 		- `unmodifiedHunger`
 		- `unmodifiedSaturationModifier`
+			- The saturation to be added is equal to the food's hunger value * the food's saturation modifier * 2.
+			- The player's total saturation value cannot exceed the player's total hunger value.
 		- `food`
 			- The eatable IItemStack
 		- `player`
@@ -21,6 +25,8 @@ Event handlers are registered through the HungerEvents class. HungerTweaker expo
 	- Constant variables:
 		- `hunger`
 		- `saturationModifier`
+			- The saturation to be added is equal to the food's hunger value * the food's saturation modifier * 2.
+			- The player's total saturation value cannot exceed the player's total hunger value.
 		- `hungerAdded`
 		- `saturationAdded`
 		- `food`
@@ -31,6 +37,8 @@ Event handlers are registered through the HungerEvents class. HungerTweaker expo
 	- Constant variables:
 		- `hunger`
 		- `saturationModifier`
+			- The saturation to be added is equal to the food's hunger value * the food's saturation modifier * 2.
+			- The player's total saturation value cannot exceed the player's total hunger value.
 		- `player`
 - `onAllowExhaustion(IEventHandler<AllowExhaustionEvent>)`
 	- Fired to determine whether the player can become exhausted or not.
