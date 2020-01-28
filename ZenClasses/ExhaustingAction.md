@@ -26,11 +26,12 @@ Non-static methods are used on instances of the class in question.
     mods.hungertweaker.ExhaustingAction.MOVEMENT_SPRINT.setDeltaExhaustion("x*2")
 This would make sprinting twice as exhausting as usual.
 
-    for action in ExhaustingAction.ALL {
+    for action in mods.hungertweaker.ExhaustingAction.ALL {
     	action.setDeltaExhaustion("x/2");
     }
 This would make every action half as exhausting as usual.
 
+    import mods.hungertweaker.ExhaustingAction;
     for action in ExhaustingAction.ALL {
     	action.setDeltaExhaustion("x*5");
     }
